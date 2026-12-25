@@ -3,7 +3,7 @@ layout: home
 hero:
   name: GameDevSkills
   text: Make games with Claude
-  tagline: A milestone pipeline with your sign-off at each step, and twelve craft skills, in any engine.
+  tagline: A milestone pipeline with your sign-off at each step, and thirteen craft skills, in any engine.
   actions:
     - { theme: brand, text: How it works, link: /guide/how-it-works }
     - { theme: alt, text: Architecture, link: /guide/architecture }

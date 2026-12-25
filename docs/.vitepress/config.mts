@@ -25,7 +25,7 @@ export default defineConfig({
         ...['game-wayfinder', 'game-plan-through-questioning', 'game-setup', 'game-big-plan'].map(skill),
       ] },
       { text: 'Craft skills', items: [
-        'game-design', 'level-design', 'game-art', 'game-audio', 'game-feel', 'playtest',
+        'game-concept', 'game-design', 'level-design', 'game-art', 'game-audio', 'game-feel', 'playtest',
         'game-narrative', 'game-ui', 'game-balance', 'game-vfx', 'game-multiplayer', 'game-release',
       ].map(skill) },
     ],

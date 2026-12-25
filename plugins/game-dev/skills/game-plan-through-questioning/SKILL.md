@@ -23,6 +23,8 @@ These are the first branches, roughly in order of what depends on what. They are
 5. **Edges:** what the game will not have.
 6. **Constraints:** who works on it, time, money, engine leanings.
 
+Once there are candidate directions (usually after the fantasy and core loop), run `game-concept`: agree its mockup list and show one rough image per direction, so the owner picks with something to look at. Finish its looks before asking for pitch approval.
+
 The next two sections feed the tree: what they turn up becomes questions for later rounds.
 
 ## 2. Test the idea

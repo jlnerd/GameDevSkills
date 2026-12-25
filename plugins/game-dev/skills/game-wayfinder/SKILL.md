@@ -28,7 +28,7 @@ Never plan the whole game in detail at once. What a build teaches changes what c
 | --- | --- | --- |
 | Agree the pitch and milestones | questioning | `game-plan-through-questioning` |
 | Choose the engine and set up the repo | questioning, then task | `game-setup` |
-| Choose the art direction | prototype | `game-art` mockups |
+| Choose the art direction | prototype | `game-concept`, then `game-art` for the art bible. Close it if pitch planning already got a look approved |
 | Milestone 1 | milestone map, after the go | section 2 |
 
 Later milestones are **not** tickets: they stay under "Not yet specified", one line each.
@@ -53,7 +53,7 @@ A prototype that isn't fun is a result, not a failure. Say so plainly and offer:
 
 A child issue of the game map, titled with its own number: `[wayfinder:map:57:P0] Prototype: <game>`. Its Notes quote the exit bar, the pillars and what the last sign-off changed.
 
-Decision tickets use the craft skills (`game-design`, `level-design`, `game-art`, `game-audio`, `game-feel`, `game-narrative`, `game-ui`, `game-balance`, `game-vfx`, `game-multiplayer`). Create only the tickets this milestone needs.
+Decision tickets use the craft skills (`game-concept`, `game-design`, `level-design`, `game-art`, `game-audio`, `game-feel`, `game-narrative`, `game-ui`, `game-balance`, `game-vfx`, `game-multiplayer`). Create only the tickets this milestone needs.
 
 **Implement tickets** run `run-multi-phase-issue` or `run-single-phase-issue` as wayfinder says. Such a session sees only the game repo, so its ticket body also carries:
 

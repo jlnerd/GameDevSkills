@@ -1,6 +1,6 @@
 # GameDevSkills
 
-A [Claude Code](https://code.claude.com) plugin for making games with Claude, in any engine. A milestone pipeline with your sign-off at each step, and twelve craft skills. It builds on [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills).
+A [Claude Code](https://code.claude.com) plugin for making games with Claude, in any engine. A milestone pipeline with your sign-off at each step, and thirteen craft skills. It builds on [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills).
 
 > **Status:** early. The skills are written and validated, and have not yet been used on a real game.
 
@@ -13,7 +13,7 @@ A [Claude Code](https://code.claude.com) plugin for making games with Claude, in
 ## Skills
 
 - Pipeline: `game-wayfinder`, `game-plan-through-questioning`, `game-setup`, `game-big-plan`.
-- Craft: `game-design`, `level-design`, `game-art`, `game-audio`, `game-feel`, `playtest`, `game-narrative`, `game-ui`, `game-balance`, `game-vfx`, `game-multiplayer`, `game-release`.
+- Craft: `game-concept`, `game-design`, `level-design`, `game-art`, `game-audio`, `game-feel`, `playtest`, `game-narrative`, `game-ui`, `game-balance`, `game-vfx`, `game-multiplayer`, `game-release`.
 
 ## Docs
 

@@ -10,7 +10,7 @@ Read [the game repo rules](../../references/game-repo.md) and [assets and licenc
 
 ## Art direction first
 
-Follow wayfinder's "mockups first": **at least three** mockups of the same game moment that differ in shape language, palette and camera, not only colour. Render them, look at each yourself, and let the owner choose. Never copy a named game's look or characters.
+If `game-concept` already got a look approved (`game/concept/` and `game/art-bible.md`), build on it and don't ask again. Otherwise follow wayfinder's "mockups first": **at least three** mockups of the same game moment that differ in shape language, palette and camera, not only colour. Render them, look at each yourself, and let the owner choose. Never copy a named game's look or characters.
 
 Write `game/art-bible.md`: palette with hex values, pixel or unit sizes, outline and lighting rules, silhouette rules, animation frame counts and rates, file formats, naming, and the approved mockup.
 
