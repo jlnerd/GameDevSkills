@@ -35,8 +35,8 @@ A line with no working command says `none` and why. Never claim a build, test or
 
 ## Rules for every skill
 
-1. **The owner decides what is fun and what the game is.** Put taste questions to them with `AskUserQuestion`, recommended option first. Never pick a look, a sound or a design direction for them.
-2. **Show, don't describe.** Anything seen or heard is offered as something to see or hear: screenshots, a short clip, a playable build, audio files. Deliver with `SendUserFile` or a private artifact; if neither exists, give the full path.
+1. **The owner decides what is fun and what the game is.** Put taste questions to them (`AskUserQuestion` in Claude Code or `ask_question` in Antigravity), recommended option first. Never pick a look, a sound or a design direction for them.
+2. **Show, don't describe.** Anything seen or heard is offered as something to see or hear: screenshots, a short clip, a playable build, audio files. Deliver with `SendUserFile` (Claude Code) or a user-facing artifact (Claude Code Artifact tool / Antigravity artifact directory); if neither exists, give the full path.
 3. **Evidence over opinion.** "It feels better" from an agent is not evidence. Cite what was run, measured or said by a player.
 4. **Every asset has a licence** in `game/assets.csv` before it is committed. See [assets](assets.md).
 5. **Original work.** Never copy another game's characters, art, levels, music or name. Take ideas about how games work, not their content.

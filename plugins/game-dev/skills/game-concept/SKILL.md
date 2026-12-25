@@ -71,4 +71,4 @@ Images from the owner's tool are **reference only**. They ship in a game only if
 
 ## Show
 
-Send the images themselves with `SendUserFile` or a private page, side by side, each labelled with what differs, with your recommendation. Then ask. Never pick the look for the owner.
+Send the images themselves (`SendUserFile` in Claude Code, or user-facing artifacts / HTML page in Antigravity), side by side, each labelled with what differs, with your recommendation. Then ask. Never pick the look for the owner.
