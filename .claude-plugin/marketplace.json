@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "game-dev",
+  "owner": { "name": "John T. Leonard", "url": "https://github.com/jlnerd" },
+  "metadata": { "description": "Claude Code skills for making games, from idea to release." },
+  "allowCrossMarketplaceDependenciesOn": ["aifactory-base"],
+  "plugins": [
+    {
+      "name": "game-dev",
+      "source": "./plugins/game-dev",
+      "description": "Make games with Claude in any engine: a milestone pipeline on wayfinder, plus craft skills."
+    }
+  ]
+}

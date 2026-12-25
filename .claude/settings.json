@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "aifactory-base": { "source": { "source": "github", "repo": "jlnerd/AiFactory-BaseSkills" } }
+  },
+  "enabledPlugins": { "aifactory-base@aifactory-base": true }
+}
