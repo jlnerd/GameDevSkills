@@ -26,7 +26,7 @@ Never plan the whole game in detail at once. What a build teaches changes what c
 
 | Ticket | Type | Runs |
 | --- | --- | --- |
-| Agree the pitch and milestones | questioning | `game-plan` |
+| Agree the pitch and milestones | questioning | `game-plan-through-questioning` |
 | Choose the engine and set up the repo | questioning, then task | `game-setup` |
 | Choose the art direction | prototype | `game-art` mockups |
 | Milestone 1 | milestone map, after the go | section 2 |
@@ -37,7 +37,7 @@ The go allows milestone work to be merged. It does **not** allow opening the nex
 
 ## 2. Milestones and their exit bars
 
-The default ladder. `game-plan` adapts it to the game, and the owner approves it.
+The default ladder. `game-plan-through-questioning` adapts it to the game, and the owner approves it.
 
 | Milestone | Question it answers | Exit bar |
 | --- | --- | --- |

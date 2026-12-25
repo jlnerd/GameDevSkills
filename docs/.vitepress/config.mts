@@ -22,7 +22,7 @@ export default defineConfig({
       ] },
       { text: 'Pipeline skills', items: [
         { text: 'Overview', link: '/skills/' },
-        ...['game-wayfinder', 'game-plan', 'game-setup', 'game-big-plan'].map(skill),
+        ...['game-wayfinder', 'game-plan-through-questioning', 'game-setup', 'game-big-plan'].map(skill),
       ] },
       { text: 'Craft skills', items: [
         'game-design', 'level-design', 'game-art', 'game-audio', 'game-feel', 'playtest',

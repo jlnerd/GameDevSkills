@@ -26,7 +26,7 @@ a game repository
 | --- | --- | --- |
 | `game-wayfinder` | `wayfinder` | Reads it and follows it, except: two levels of maps, milestone exit bars, sign-off |
 | `game-big-plan` | `big-plan` | Same process, with game requirements added for the planner |
-| `game-plan` | `plan-through-questioning` | A fixed order of game questions, then scope cutting |
+| `game-plan-through-questioning` | `plan-through-questioning` | A fixed order of game questions, then scope cutting |
 | Build tickets | `run-single-phase-issue`, `run-multi-phase-issue` | Used unchanged; the ticket body carries the game context |
 | Performance | `performance-review-and-fix` | Called for frame and memory budgets |
 | After a sign-off | `integrate-learnings` | Offered, never automatic |

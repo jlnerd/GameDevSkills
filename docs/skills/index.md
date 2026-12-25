@@ -5,7 +5,7 @@
 | Skill | What it does |
 | --- | --- |
 | [game-wayfinder](./game-wayfinder) | Runs a whole game, one signed-off milestone at a time |
-| [game-plan](./game-plan) | Turns an idea into a one-page pitch and milestones |
+| [game-plan-through-questioning](./game-plan-through-questioning) | Turns an idea into a one-page pitch and milestones |
 | [game-setup](./game-setup) | Picks the engine and proves the build, test and capture commands |
 | [game-big-plan](./game-big-plan) | Plans a large feature |
 

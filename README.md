@@ -12,7 +12,7 @@ A [Claude Code](https://code.claude.com) plugin for making games with Claude, in
 
 ## Skills
 
-- Pipeline: `game-wayfinder`, `game-plan`, `game-setup`, `game-big-plan`.
+- Pipeline: `game-wayfinder`, `game-plan-through-questioning`, `game-setup`, `game-big-plan`.
 - Craft: `game-design`, `level-design`, `game-art`, `game-audio`, `game-feel`, `playtest`, `game-narrative`, `game-ui`, `game-balance`, `game-vfx`, `game-multiplayer`, `game-release`.
 
 ## Docs
