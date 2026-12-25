@@ -1,0 +1,27 @@
+name: Validate
+
+# Manual only, to keep CI cost down. The weekly ci-health routine dispatches it.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Install Claude Code CLI
+        run: npm install -g @anthropic-ai/claude-code@2.1.358
+      - name: Validate marketplace and plugin
+        run: |
+          claude plugin validate --strict .
+          claude plugin validate --strict plugins/game-dev
+      - name: Check scripts, links and skill list
+        run: python3 tests/test_pack.py
+      - name: Build docs
+        run: npm ci && npm run docs:build
