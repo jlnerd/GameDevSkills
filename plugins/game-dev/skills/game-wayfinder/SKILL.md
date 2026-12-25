@@ -22,6 +22,8 @@ Request: `$ARGUMENTS`
 
 Never plan the whole game in detail at once. What a build teaches changes what comes next.
 
+**Concept mockups while charting (optional).** For a new game, wayfinder's charting offers `game-concept` while the destination is being named. Make that offer once. If mockups were made, the pitch and art direction tickets build on them; if the owner declined, don't run `game-concept` from those tickets unless they ask.
+
 ## 1. The game map
 
 | Ticket | Type | Runs |

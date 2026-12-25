@@ -24,7 +24,7 @@ a game repository
 
 | game-dev | Base skill | How |
 | --- | --- | --- |
-| `game-wayfinder` | `wayfinder` | Reads it and follows it, except: two levels of maps, milestone exit bars, sign-off |
+| `game-wayfinder` | `wayfinder` | Reads it and follows it, except: two levels of maps, milestone exit bars, sign-off; optional concept mockups while charting a new game |
 | `game-big-plan` | `big-plan` | Same process, with game requirements added for the planner |
 | `game-plan-through-questioning` | `plan-through-questioning` | A fixed order of game questions, then scope cutting |
 | Build tickets | `run-single-phase-issue`, `run-multi-phase-issue` | Used unchanged; the ticket body carries the game context |

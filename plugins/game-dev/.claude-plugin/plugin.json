@@ -1,6 +1,6 @@
 {
   "name": "game-dev",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Make games with Claude in any engine: a milestone pipeline on wayfinder, plus craft skills.",
   "author": { "name": "John T. Leonard", "url": "https://github.com/jlnerd" },
   "license": "Apache-2.0",
