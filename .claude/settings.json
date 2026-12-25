@@ -1,6 +1,19 @@
 {
   "extraKnownMarketplaces": {
-    "aifactory-base": { "source": { "source": "github", "repo": "jlnerd/AiFactory-BaseSkills" } }
+    "aifactory-base": {
+      "source": {
+        "source": "github",
+        "repo": "jlnerd/AiFactory-BaseSkills"
+      }
+    }
   },
-  "enabledPlugins": { "aifactory-base@aifactory-base": true }
+  "enabledPlugins": {
+    "aifactory-base@aifactory-base": true
+  },
+  "permissions": {
+    "allow": [
+      "mcp__claude-code-remote__add_repo",
+      "Bash(gh api -X PUT repos/*/pulls/*/merge*)"
+    ]
+  }
 }
