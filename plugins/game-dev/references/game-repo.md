@@ -6,6 +6,7 @@ Every skill in this plugin reads and writes these files. Each milestone runs in 
 game/project.md      # engine, targets and the engine contract (below)
 game/pitch.md        # one-page promise: player, fantasy, core loop, pillars, edges; approved by the owner
 game/design/         # systems, levels, story, interface: one file per subject
+game/concept/        # concept mockups, their sources and image prompts
 game/art-bible.md    # look, palette, sizes, formats, approved mockups
 game/audio-bible.md  # sound direction, loudness, formats
 game/milestones.md   # milestone list, exit bar of each, sign-offs received

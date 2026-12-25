@@ -6,7 +6,7 @@ argument-hint: "[screen or problem]"
 
 # Game UI
 
-Read [the game repo rules](../../references/game-repo.md). For a new screen or HUD, follow wayfinder's "mockups first": rendered choices at target resolutions, owner picks.
+Read [the game repo rules](../../references/game-repo.md). Start from any approved `game-concept` screens in `game/concept/`. For a new screen or HUD, follow wayfinder's "mockups first": rendered choices at target resolutions, owner picks.
 
 - Show what the player needs for the next decision; hide the rest.
 - Every screen works with each supported input, with visible focus and a way back.

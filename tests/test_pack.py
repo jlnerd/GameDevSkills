@@ -63,6 +63,25 @@ class Sfx(unittest.TestCase):
             self.assertNotEqual(sfx.synthesize("jump", 1), sfx.synthesize("jump", 2))
 
 
+class RenderKit(unittest.TestCase):
+    def test_fetch_writes_a_ledger_the_asset_check_accepts(self):
+        kit = load("game-concept/scripts/render_kit.py")
+        files = {"gltf": {"2k": {"gltf": {"url": "u", "include": {"textures/a.jpg": {"url": "v"}}}}}}
+        kit._json = lambda url: {"authors": {"A": "All"}} if "/info/" in url else files
+        kit._read = lambda url: b"x"
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "cache"
+            kit.fetch(out, {"models": ["crate"]})
+            ledger = kit.fetch(out, {"models": ["crate"]}).read_text()
+            self.assertTrue((out / "crate/textures/a.jpg").exists())
+            self.assertEqual(ledger.count("CC0"), 1)
+
+    def test_server_paths_cannot_leave_the_folder(self):
+        kit = load("game-concept/scripts/render_kit.py")
+        with self.assertRaises(ValueError):
+            kit._inside(Path("cache"), "crate/../../secret")
+
+
 class Assets(unittest.TestCase):
     def test_unlisted_and_unlicensed_assets_are_reported(self):
         assets = load("game-setup/scripts/check_assets.py")

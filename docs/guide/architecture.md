@@ -5,7 +5,7 @@
 ```
 game-dev (this repository)
   Pipeline: 4 skills
-  Craft: 12 skills
+  Craft: 13 skills
   Shared rules and licences
         │ extends and calls
         ▼
@@ -40,7 +40,9 @@ The base skills are read, not copied, so a fix there reaches games too. The cost
 Chosen by the owner:
 
 - **Any engine.** No skill assumes one. Each game writes an [engine contract](https://github.com/jlnerd/GameDevSkills/blob/main/plugins/game-dev/references/game-repo.md#the-engine-contract).
-- **Pipeline and craft skills together**, with all twelve craft skills in the first release.
+- **Pipeline and craft skills together**, with all twelve craft skills in the first release. `game-concept` came next.
+- **Concept mockups** happen while the pitch is planned, cover looks and screens for the owner only, and each game gets its own list.
+- **Images fit the game**: 3D renders or drawings, plus prompts for the owner's own image tool.
 - **Sign-off at every milestone.**
 - **Art and sound** are made by Claude or come from free packs, with no extra paid service.
 - **Build first, review this page, then test on a real game.**
@@ -49,7 +51,8 @@ Chosen by Claude, open to change:
 
 - **One plugin**, not a plugin per engine or per craft. Simpler to install; engine-specific helpers can be added later.
 - **Craft skills are short.** They set checks and limits and leave engine detail to current documentation.
-- **Two small scripts only:** a sound effect synthesizer and an asset licence check.
+- **Three small scripts only:** a sound effect synthesizer, an asset licence check and a render kit for mockups.
+- **Prompted images are reference only** unless the owner says they ship.
 - **No closing podcast** per milestone, unlike plain `wayfinder`; a short sign-off page instead.
 
 ## Known limits
@@ -63,5 +66,5 @@ Chosen by Claude, open to change:
 
 1. Is the five-milestone ladder right?
 2. Should engine adapters (for example Godot or web) come next?
-3. Is twelve craft skills too many to keep good?
+3. Is thirteen craft skills too many to keep good?
 4. Should the repository and this site be public?

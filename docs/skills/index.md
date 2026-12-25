@@ -13,6 +13,7 @@
 
 | Skill | What it does |
 | --- | --- |
+| [game-concept](./game-concept) | Concept mockups of looks and screens |
 | [game-design](./game-design) | Mechanics, loops and progression |
 | [level-design](./level-design) | Levels, puzzles, encounters and tutorials |
 | [game-art](./game-art) | Art direction and visual assets |
