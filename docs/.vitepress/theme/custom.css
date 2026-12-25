@@ -13,3 +13,45 @@
 .dark {
   --vp-code-block-bg: var(--vp-c-bg-soft);
 }
+
+/* Arcade color style: neon pink and cyan. */
+:root {
+  --vp-c-brand-1:#b3127f;
+  --vp-c-brand-2:#c91c91;
+  --vp-c-brand-3:#d9269d;
+  --vp-c-brand-soft: color-mix(in srgb,#d9269d 16%,transparent);
+  --vp-button-brand-bg: #b3127f;
+  --vp-button-brand-hover-bg: #c91c91;
+  --vp-button-brand-active-bg: #d9269d;
+  --vp-button-brand-text: #ffffff;
+  --vp-button-brand-hover-text: #ffffff;
+  --vp-button-brand-active-text: #ffffff;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(115deg,#b3127f,#0b7285);
+}
+.dark {
+  --vp-c-brand-1:#ff5cc8;
+  --vp-c-brand-2:#ff7ad2;
+  --vp-c-brand-3:#c4208c;
+  --vp-c-brand-soft: color-mix(in srgb,#c4208c 16%,transparent);
+  --vp-button-brand-bg: #ff5cc8;
+  --vp-button-brand-hover-bg: #ff7ad2;
+  --vp-button-brand-active-bg: #c4208c;
+  --vp-button-brand-text: #14000d;
+  --vp-button-brand-hover-text: #14000d;
+  --vp-button-brand-active-text: #14000d;
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(115deg,#ff5cc8 20%,#3be8ff);
+}
+.VPFeature:hover {
+  border-color: var(--vp-c-brand-1);
+}
+.dark .VPFeature {
+  border-color: #3a1230;
+}
+.VPContent .vp-doc h2 {
+  border-top-color: color-mix(in srgb,var(--vp-c-brand-1) 35%,transparent);
+}
+.vp-doc h2 {
+  color: var(--vp-c-brand-1);
+}
