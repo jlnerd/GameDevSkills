@@ -1,0 +1,12 @@
+{
+  "name": "game-dev",
+  "author": {
+    "name": "John T. Leonard",
+    "url": "https://github.com/jlnerd"
+  },
+  "homepage": "https://github.com/jlnerd/GameDevSkills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jlnerd/GameDevSkills"
+  }
+}

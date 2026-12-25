@@ -45,7 +45,32 @@ class Pack(unittest.TestCase):
     def test_manifests_agree(self):
         market = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
         plugin = json.loads((PLUGIN / ".claude-plugin/plugin.json").read_text())
+        agy_plugin = json.loads((PLUGIN / "plugin.json").read_text())
         self.assertEqual(market["plugins"][0]["name"], plugin["name"])
+        self.assertEqual(plugin["name"], agy_plugin["name"])
+
+    def test_every_skill_has_valid_frontmatter(self):
+        for name in SKILLS:
+            text = (PLUGIN / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+            m = re.match(r"^---\n(.*?)\n---", text, re.S)
+            self.assertIsNotNone(m, f"{name}: missing YAML frontmatter")
+            self.assertRegex(m.group(1), r"(?m)^description:\s*\S+", f"{name}: missing description")
+
+    def test_agents_config_resolves(self):
+        cfg_path = ROOT / ".agents/plugins.json"
+        self.assertTrue(cfg_path.is_file(), f"missing {cfg_path}")
+        cfg = json.loads(cfg_path.read_text(encoding="utf-8"))
+        for entry in cfg.get("entries", []):
+            target = ROOT / entry["path"]
+            self.assertTrue(target.is_dir(), f"{cfg_path}: missing path {entry['path']}")
+            self.assertTrue(any((p / "plugin.json").is_file() for p in target.iterdir() if p.is_dir()),
+                            f"{cfg_path}: no plugin.json under {entry['path']}")
+
+    def test_agents_md_under_cap_if_present(self):
+        agents_md = ROOT / "AGENTS.md"
+        if agents_md.is_file():
+            size = len(agents_md.read_bytes())
+            self.assertLessEqual(size, 24000, f"AGENTS.md is {size} bytes (max 24000)")
 
 
 class Sfx(unittest.TestCase):

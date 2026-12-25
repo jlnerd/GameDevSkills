@@ -6,7 +6,7 @@ argument-hint: "[idea, notes or existing pitch]"
 
 # Game plan through questioning
 
-This is `plan-through-questioning` from the `aifactory-base` plugin, applied to a game. **Read that skill first and follow all of it**: the design tree, rounds through `AskUserQuestion` with the recommended answer first, and no acting on decisions until the owner confirms you share an understanding. If the plugin is not loaded, read it with `gh api repos/jlnerd/AiFactory-BaseSkills/contents/plugins/aifactory-base/skills/plan-through-questioning/SKILL.md -H "Accept: application/vnd.github.raw"`.
+This is `plan-through-questioning` from the `aifactory-base` plugin, applied to a game. **Read that skill first and follow all of it**: the design tree, rounds through the question tool (`AskUserQuestion` in Claude Code or `ask_question` in Antigravity) with the recommended answer first, and no acting on decisions until the owner confirms you share an understanding. If the plugin is not loaded, read it with `gh api repos/jlnerd/AiFactory-BaseSkills/contents/plugins/aifactory-base/skills/plan-through-questioning/SKILL.md -H "Accept: application/vnd.github.raw"`.
 
 Also read [the game repo rules](../../references/game-repo.md) and any notes the owner has.
 

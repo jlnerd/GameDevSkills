@@ -16,4 +16,4 @@ Read [the game repo rules](../../references/game-repo.md). Start from any approv
 
 From the [basic Game Accessibility Guidelines](https://gameaccessibilityguidelines.com/basic/): remappable controls, readable default text size and strong contrast, nothing essential by colour or sound alone, subtitles, separate volume controls, text at the player's pace, no flickering, saved settings, difficulty options. Read the list itself for the rest, and record what is skipped and why.
 
-For Dear ImGui interfaces in John's repos, also follow `.claude/rules/imgui-ui-standards.md`.
+For Dear ImGui interfaces in John's repos, also follow `.claude/rules/imgui-ui-standards.md` (indexed in `AGENTS.md`).
