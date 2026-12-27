@@ -7,6 +7,7 @@ hero:
   actions:
     - { theme: brand, text: How it works, link: /guide/how-it-works }
     - { theme: alt, text: Architecture, link: /guide/architecture }
+    - { theme: alt, text: Install, link: /guide/install }
 features:
   - title: One milestone at a time
     details: Concept, prototype, vertical slice, content, release. Nothing moves on until you have played it and signed off.
