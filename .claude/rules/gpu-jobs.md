@@ -2,52 +2,42 @@
 
 # Paid GPU Jobs on Hugging Face: Tight Budget, CPU First
 
-This rule applies in every one of John's repositories. GPU runs go through Hugging Face, and **the budget is very limited**: at most $30 a month, shared by all repositories. Treat every GPU minute as scarce. A failed job still costs money.
+GPU runs go through Hugging Face. **The budget is very limited**: at most $30 a month, shared by all repositories. Failed jobs still cost money.
 
 ## Ask Before Every Paid Job
 
-John approves each paid job before it starts, CPU flavors included. Ask with the script and commit, the GPU, the time limit, the maximum cost (hourly price times time limit), this month's spend so far, and what CPU testing passed. One approval covers one job: a retry, a longer time limit or a bigger GPU needs a new one. An access token or a working `hf` command in the session is not approval.
-
-This overrides the "carry on" defaults in `autonomy.md`. While you wait, keep doing work that needs no GPU.
+John approves each paid job before it starts, CPU flavors included. Ask with the script and commit, hardware, time limit, maximum cost (hourly price × limit), this month's spend, and what CPU testing passed. One approval covers one job: a retry, longer limit or bigger GPU needs a new one. A token or working `hf` command is not approval. This overrides `autonomy.md`'s "carry on" defaults. Meanwhile, do work that needs no GPU.
 
 ## Test on CPU First
 
 No GPU job until all of this passes on CPU:
 
-- The exact entry script runs end to end on a tiny input (a few samples, a few steps), with the same arguments, config and output paths as the real run.
-- Unit tests for the data loading, the metrics and the saving of results pass.
-- Saving a checkpoint and resuming from it works.
-- Dependencies are pinned, and every model and dataset the job fetches exists and loads.
+- The exact entry script runs end to end on a tiny input, with the real run's arguments, config and output paths.
+- Unit tests for data loading, metrics and result saving pass.
+- Checkpoint save and resume works.
+- Dependencies are pinned, and every model and dataset fetched exists and loads.
 
-What only a GPU can show (CUDA kernels, memory use, speed) goes in a smoke test: the cheapest GPU that fits, a few minutes, approved like any job. Size the full run from its measured speed, not from a guess.
+What only a GPU can show (CUDA, memory, speed) goes in a smoke test: cheapest GPU that fits, a few minutes, approved like any job. Size the full run from its measured speed.
 
-## Keep Each Job Cheap and Recoverable
+## Keep Jobs Cheap and Recoverable
 
-- Use the cheapest GPU with enough memory, and one GPU. Read current prices with `hf jobs hardware`.
-- Always set `--timeout`. The default is 30 minutes, and the time limit counts image pulls and volume mounts. Billing is per minute while a job is starting or running, downloads included.
-- Save checkpoints, logs and results to Hugging Face storage as the job runs, so a timeout or crash loses little.
-- Watch the logs at the start and cancel (`hf jobs cancel <id>`) as soon as something is wrong.
-- After a failure, reproduce and fix it on CPU before asking to run again. Never retry in a loop.
-- Cache what you can (weights, preprocessed data), and don't redo a run whose saved result still answers the question.
+- One GPU, the cheapest with enough memory (prices: `hf jobs hardware`).
+- Always set `--timeout` (default 30 min). It counts image pulls and volume mounts, and billing is per minute from start, downloads included.
+- Save checkpoints, logs and results to HF storage as the job runs.
+- Watch logs at the start; `hf jobs cancel <id>` as soon as something is wrong.
+- Fix failures on CPU before asking again. Never retry in a loop.
+- Cache weights and preprocessed data; don't redo a run whose saved result still answers the question.
 
 ## Nothing That Keeps Billing
 
-Don't create any of these without John's approval for that specific thing: scheduled jobs, paid Space hardware (an upgraded Space runs until paused), Inference Endpoints, paid Inference Providers calls, SSH or port-exposing jobs, or multi-GPU flavors. After any job, check with `hf jobs ps` that nothing of yours is still running.
-
-Never change billing settings or add credits. Automatic recharge stays off; the prepaid balance is the hard stop.
+Without John's approval for that specific thing, create no scheduled jobs, paid Space hardware (runs until paused), Inference Endpoints, paid Inference Providers calls, SSH or port-exposing jobs, or multi-GPU flavors. After any job, check `hf jobs ps` shows nothing of yours running. Never change billing settings or add credits; automatic recharge stays off.
 
 ## Track Spend
 
-The shared ledger is [jlnerd/Portfolio#194](https://github.com/jlnerd/Portfolio/issues/194). Before asking, add up this month's entries (`hf jobs ps -a` shows recent jobs to cross-check). After each job, add one comment there with the actual cost. Keep $5 of the month's $30 in reserve for reruns: don't plan into it.
+The shared ledger is [jlnerd/Portfolio#194](https://github.com/jlnerd/Portfolio/issues/194). Before asking, add up this month's entries (cross-check `hf jobs ps -a`). After each job, comment the actual cost there. Keep $5 of the $30 in reserve for reruns.
 
-## Free Option for Demos
+## Also
 
-ZeroGPU Spaces give a free daily GPU quota (about 5 minutes for a free account) to Gradio demos. Use it for demos only, not training or batch work.
-
-## Data
-
-Keep uploads private unless John asks to publish. Upload only what the job needs, never secrets, tokens or private data.
-
-## Starting Point
-
-`jlnerd/CoFoldBench` has a job runner that prints the maximum cost and refuses to submit without it (`scripts/hf_job.py`, `docs/gpu-jobs.md`). Follow its pattern for new runners.
+- ZeroGPU Spaces (about 5 free GPU minutes a day) are for Gradio demos only, not training or batch work.
+- Keep uploads private unless John asks to publish. Upload only what the job needs, never secrets or private data.
+- For new job runners, follow `jlnerd/CoFoldBench` (`scripts/hf_job.py`, `docs/gpu-jobs.md`), which prints the maximum cost and refuses to submit without it.
