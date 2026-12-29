@@ -25,6 +25,7 @@ Shared rules apply across John's repositories and live in `.claude/rules/` (read
 - [`no-asking-for-sources-and-docs.md`](.claude/rules/no-asking-for-sources-and-docs.md): Don't Ask Before Fetching Sources or Publishing Docs
 - [`gpu-jobs.md`](.claude/rules/gpu-jobs.md): Paid GPU Jobs on Hugging Face: Tight Budget, CPU First
 - [`docs-presentations-papers-reports.md`](.claude/rules/docs-presentations-papers-reports.md): Presentations, Papers, & Reports on Docs Sites
+- [`no-ai-callouts.md`](.claude/rules/no-ai-callouts.md): Don't Call Out Agent-Written Work
 
 Workflow skills (`wayfinder`, `run-multi-phase-issue`, `run-single-phase-issue`, `big-plan`, `plan-through-questioning`, `integrate-learnings`) live in `jlnerd/AiFactory-BaseSkills` (`plugins/aifactory-base/skills/<name>/SKILL.md`). In Antigravity, read a mounted clone, `~/.gemini/config/plugins/`, or fetch via `gh api`.
 <!-- rule-sync:end -->

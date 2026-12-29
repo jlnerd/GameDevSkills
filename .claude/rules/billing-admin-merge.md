@@ -15,7 +15,7 @@ When GitHub Actions can't run because of the account's billing, checks fail with
 
 1. Run locally what the blocked workflows would have run (commands in `CLAUDE.md` or `AGENTS.md`). All must pass. Name anything that can't run here as "not run locally".
 2. The PR must otherwise be ready under `merge-prs.md`: not a draft, comments resolved, no conflict.
-3. Comment on the PR: CI blocked by billing (link one run), what you ran and the result, what wasn't run, and that you are admin-merging. End with an agent-written footer.
+3. Comment on the PR: CI blocked by billing (link one run), what you ran and the result, what wasn't run, and that you are admin-merging.
 4. Squash-merge as repository admin: `gh api -X PUT repos/<owner>/<repo>/pulls/<number>/merge -f merge_method=squash` (or `gh pr merge <number> --squash --admin` where porcelain works).
 5. If GitHub refuses, stop, leave the PR open and say what refused it. No other route.
 
