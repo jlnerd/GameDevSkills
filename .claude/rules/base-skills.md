@@ -9,7 +9,7 @@ The idea-to-merged-code skills live in `jlnerd/AiFactory-BaseSkills`, at `plugin
 Before the first step of every task, ticket or delegated job:
 
 - List the skills directory and check for a match: some (`academic-paper`, `wayfinder`) are user-invoked only and never appear in your skill list.
-- Asking for the deliverable is asking for its skill ("write an academic paper" means `academic-paper`; a ticket naming a method means follow it).
+- Asking for the deliverable is asking for its skill ("report on this experiment" means `experiment-report`; "write an academic paper" or "full academic paper" means `academic-paper`; a ticket naming a method means follow it).
 - Follow the whole `SKILL.md`, including its questions and go gate.
 - Never skip or swap a skill or a ticket's method on your own. If something lighter seems to fit, ask John and wait. This overrides `autonomy.md`'s "say so and continue" for skills and methods.
 - Name the skill when you file a ticket or brief another agent, and name the skills you followed in your final report.
@@ -19,7 +19,8 @@ Before the first step of every task, ticket or delegated job:
 - `wayfinder`: an effort too big for one session, run as a map issue with child tickets. Only when John asks for wayfinder, a map or wayfinding.
 - `run-multi-phase-issue`: one large or risky issue, plan to merged PR, a fresh sub-agent per phase.
 - `run-single-phase-issue`: one small, well-scoped issue in one pass.
-- `academic-paper`: any academic, conference or journal paper.
+- `experiment-report`: reports on experiments, benchmarks, ablations, model comparisons, training runs or hyperparameter sweeps ([docs](https://jlnerd.github.io/AiFactory-BaseSkills/skills/experiment-report)).
+- `academic-paper`: writing more robust, long, full academic, conference, journal or research-review papers ([docs](https://jlnerd.github.io/AiFactory-BaseSkills/skills/academic-paper)).
 
 List the directory for the others.
 
