@@ -2,8 +2,6 @@
 
 A [Claude Code](https://code.claude.com) plugin for making games with Claude, in any engine. A milestone pipeline with your sign-off at each step, and thirteen craft skills. It builds on [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills).
 
-> **Status:** early. The skills are written and validated, and have not yet been used on a real game.
-
 ## Install
 
 `game-dev` needs [`aifactory-base`](https://github.com/jlnerd/AiFactory-BaseSkills), whose skills it extends. Add `aifactory-base` first: without it, `game-dev` installs but fails to load.
